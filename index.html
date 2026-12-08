@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#650e29"><title>Arshi & Mohammed Hasan | Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#700e2d;--wine2:#9e2448;--deep:#260813;--gold:#e6c68a;--cream:#fff5e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#3b0819;color:var(--cream);font-family:'Cormorant Garamond',Georgia,serif;overflow-x:hidden}
+button,input,textarea,select{font:inherit}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:40px 20px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#a3284a 0,#74132f 45%,#370716 100%)}
+.hero:before{content:"";position:absolute;inset:-40%;background-image:radial-gradient(2px 2px at 10% 20%,#fff 50%,transparent 65%),radial-gradient(1px 1px at 35% 65%,#ffe6bb 50%,transparent 65%),radial-gradient(2px 2px at 70% 35%,#fff2d2 50%,transparent 65%),radial-gradient(1px 1px at 90% 80%,#fff 50%,transparent 65%);background-size:125px 135px;opacity:.55;animation:sparkle 7s linear infinite}
+@keyframes sparkle{to{transform:translate3d(-40px,30px,0)}}
+.spark{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff1ce;box-shadow:0 0 12px 3px #ffe0a0;animation:blink 2.8s infinite ease-in-out}
+@keyframes blink{0%,100%{opacity:.12;transform:scale(.5)}50%{opacity:1;transform:scale(1.6)}}
+.curtain{position:absolute;z-index:5;inset:0 auto 0 0;width:51%;background:repeating-linear-gradient(90deg,#380718 0 9px,#76122e 17px,#a22a4d 25px,#570a23 36px);box-shadow:inset -12px 0 22px #20040e;transition:transform 2.8s cubic-bezier(.7,0,.15,1);pointer-events:none}
+.curtain.right{left:auto;right:0}.curtain.left{left:0}
+body.open .curtain.left{transform:translateX(-102%)}body.open .curtain.right{transform:translateX(102%)}
+.hero-content{position:relative;z-index:2;width:min(100%,570px);opacity:0;transform:scale(.96);transition:opacity 1.5s .8s,transform 1.5s .8s}
+body.open .hero-content{opacity:1;transform:scale(1)}
+.kicker{font-size:13px;letter-spacing:.18em;color:#f1d9c0;font-style:italic}
+.names{font-family:'Great Vibes',cursive;color:#fff0e2;font-size:clamp(58px,14vw,94px);line-height:1.05;text-shadow:0 2px 22px #ffd9d977;margin:16px 0}
+.amp{font-family:'Great Vibes';font-size:44px;color:var(--gold);display:block;margin:-2px}
+.date-top{font-size:15px;letter-spacing:.35em;color:#f1d7b0;margin-top:24px}
+.stage{width:min(92vw,480px);height:150px;margin:18px auto 0;position:relative;border-radius:50%;background:radial-gradient(ellipse,#ffd5c9aa 0,#f8a8a755 34%,transparent 72%);filter:drop-shadow(0 0 24px #ffd3c9)}
+.stage:before{content:"";position:absolute;bottom:20px;left:5%;width:90%;height:26px;border-radius:50%;border:2px solid #ffe3cf;box-shadow:0 0 20px #ffc6b7,inset 0 0 18px #ffd7c8}
+.openbtn,.goldbtn{border:1px solid #f2d7a0;border-radius:40px;padding:15px 30px;background:linear-gradient(110deg,#fff0c9,#c89b60);color:#64132e;letter-spacing:.14em;font-size:13px;cursor:pointer;box-shadow:0 8px 28px #1c030c99;position:relative;z-index:12;touch-action:manipulation}
+.openbtn{position:fixed;z-index:40;left:50%;top:72%;transform:translateX(-50%);margin:0;white-space:nowrap;animation:buttonPulse 1.8s infinite}
+@keyframes buttonPulse{50%{box-shadow:0 0 25px 7px #f6d28a88,0 8px 28px #1c030c99;filter:brightness(1.12)}}
+.scrollhint{font-size:10px;letter-spacing:.28em;margin-top:24px;color:#f4dfc3;animation:updown 2s infinite}@keyframes updown{50%{transform:translateY(6px)}}
+.music{position:fixed;right:13px;top:13px;z-index:30;border:1px solid #e5c58a;border-radius:30px;background:#6a102bd9;color:#ffe9cc;padding:10px 14px;font-size:11px;cursor:pointer}
+.autoscroll{position:fixed;z-index:30;left:12px;bottom:15px;display:none;gap:7px}.autoscroll button{border:1px solid #e5c58a;border-radius:24px;background:#5c0b25ed;color:#ffebd0;padding:9px 13px;font-size:11px}
+nav{position:sticky;top:0;z-index:20;display:flex;justify-content:center;gap:4px;flex-wrap:wrap;background:#5c0b25ed;backdrop-filter:blur(8px);border-bottom:1px solid #e4c18a66;padding:8px 4px}
+nav a{color:#fbe8d0;text-decoration:none;font-size:10px;letter-spacing:.1em;padding:7px 8px}
+.section{padding:74px 18px;text-align:center;position:relative;overflow:hidden}.section.red{background:radial-gradient(ellipse at 50% 0,#a3294c,#6c0e2a 62%,#42091b)}.section.dark{background:#290812}.section.satin{background:linear-gradient(145deg,#9b2345,#5e0c26 45%,#a72d50)}.section.ivory{background:#fff5e9;color:#70213b}.inner{max-width:680px;margin:auto;position:relative;z-index:1}
+.eyebrow{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:#e9c98f}.ivory .eyebrow{color:#a65c61}
+h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(43px,10vw,66px);color:#f5dfbd;margin:12px 0 20px}.ivory h2{color:#a52b4a}
+.copy{font-size:19px;line-height:1.65;color:#f8e9db}.ivory .copy{color:#70364a}.script{font-family:'Great Vibes',cursive;font-size:42px;color:#f5d6c8}
+.paper{max-width:440px;margin:25px auto;padding:28px 24px;background:#fff8ed;color:#753047;border:1px solid #d9bd8c;box-shadow:0 18px 40px #23040f99}.paper .script{color:#a23c55}.paper p{font-size:17px;line-height:1.65}
+.savebox{max-width:390px;margin:26px auto;padding:24px 18px;background:#fff8ed;color:#7b2940;border:1px solid #d9b77e;box-shadow:0 18px 40px #24051088;perspective:1000px}
+.month{font-size:31px;color:#9c3150;font-family:'Playfair Display',serif}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:15px;font-size:14px}.calendar span{padding:7px 0;min-height:30px}.calendar .chosen{position:relative;border-radius:50%;background:#a52d4d;color:#fff;box-shadow:0 0 13px #b83d5d}.calendar .chosen:after{content:"♥";position:absolute;color:#c51f4b;font-size:22px;left:50%;top:50%;transform:translate(-50%,-50%);text-shadow:0 1px 4px white;animation:heart 1s infinite;z-index:2}@keyframes heart{50%{transform:translate(-50%,-50%) scale(1.3)}}
+.calendar-page{transition:transform .65s;transform-origin:left center}.calendar-page.turn{transform:rotateY(-18deg);opacity:.7}
+.cal-controls{display:flex;justify-content:center;gap:12px;margin-top:16px}.cal-controls button{border:1px solid #a56b65;background:#fff;color:#87324c;border-radius:24px;padding:8px 16px;cursor:pointer}
+.count{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:25px auto}.time{min-width:65px;padding:12px 8px;border:1px solid #dfbd80;background:#5c0b25;border-radius:3px;color:#fff0d9}.time b{display:block;font-size:25px;font-weight:400}.time small{font-size:9px;letter-spacing:.16em}
+.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:25px 0}.detail{padding:23px 15px;border:1px solid #e0bc7d;background:#590b25a8}.detail h3{font-size:24px;font-weight:400;color:#f4d7a9;margin:0 0 8px}.detail p{font-size:17px;line-height:1.6;margin:0}
+.mapbtn{display:inline-block;margin-top:22px;text-decoration:none;border:1px solid #f2d7a0;border-radius:30px;padding:13px 22px;background:linear-gradient(110deg,#fff0c9,#c89b60);color:#64132e;letter-spacing:.1em}
+.card{max-width:430px;margin:25px auto;padding:9px;background:#fff8ed;border:1px solid #d5b276;box-shadow:0 18px 45px #1d030c99}.card img{width:100%;display:block;height:auto}
+.form{max-width:500px;margin:24px auto;padding:23px;background:#fff7ec;color:#76223d;text-align:left;border:1px solid #d9b77a}.form label{display:block;margin:12px 0 5px;font-size:14px}.form input,.form textarea,.form select{width:100%;padding:12px;border:1px solid #d8c2a5;background:#fff;color:#542034}.form textarea{min-height:85px}.form button{width:100%;padding:13px;background:#9d2143;color:white;border:0;margin-top:15px;cursor:pointer}
+.wish{max-width:500px;margin:10px auto;background:#fff6e9;color:#70243c;text-align:left;padding:14px;border-left:3px solid #d4aa6d}
+footer{padding:45px 18px;text-align:center;background:#260711;color:#edcd98;font-size:15px;line-height:1.8}
+@media(max-width:390px){nav a{font-size:9px;padding:6px 5px}.section{padding:60px 15px}.copy{font-size:17px}}
+</style></head><body>
+<audio id="bgMusic" src="wedding-instrumental.wav" loop preload="auto"></audio>
+<button class="music" id="music">♫ PLAY MUSIC</button>
+<div class="autoscroll" id="scrollControls"><button id="pauseScroll">Ⅱ PAUSE</button><button id="resumeScroll">▶ RESUME</button></div>
+<section class="hero" id="top"><div id="sparks"></div><div class="curtain left"></div><div class="curtain right"></div>
+ <div class="hero-content"><div class="kicker">Together with our families</div>
+  <div class="names">Arshi <span class="amp">&amp;</span> Mohammed Hasan</div>
+  <div class="kicker">Invite you to celebrate our Nikah &amp; Reception</div>
+  <div class="date-top">01 · 01 · 2027</div><div class="stage"></div>
+  <div class="scrollhint">TOUCH THE BUTTON TO OPEN</div>
+ </div>
+ <button class="openbtn" id="open">♥ TOUCH TO OPEN ♥</button>
+</section>
+<nav><a href="#invitation">INVITATION</a><a href="#date">SAVE THE DATE</a><a href="#venue">WHERE</a><a href="#blessings">BLESSINGS</a><a href="#wishes">WISHES</a><a href="#rsvp">RSVP</a></nav>
+<main>
+<section class="section satin" id="invitation"><div class="inner"><div class="eyebrow">Dear family and friends</div><div class="paper"><div class="script">With the Blessing of Allah</div>
+ <p>With the Blessing of Allah &amp; Prayers of Grand Parents</p><p>Mrs. Sabera Patel &amp; Late Mr. Gulam Husein Kasam Patel<br>Mrs. Zubeda K. Madni &amp; Mr. Abdul Kader A. Madni<br>Mrs. Amina Salim Patel<br>Mr. Salim Gulam Husein Patel</p>
+ <p>We request the honour of your presence at the wedding ceremony of our daughter</p><div class="script">Arshi</div><p>W E D S</p><div class="script">Mohammed Hasan</div><p>S/o Rehana Moosa Patel</p></div><p class="copy">Your presence and duas will make our celebration more special.</p></div></section>
+<section class="section dark" id="date"><div class="inner"><div class="eyebrow">A day to remember</div><h2>Save the date</h2><p class="copy">Turn the calendar to our special day</p>
+ <div class="savebox"><div class="calendar-page" id="calendarPage"><div class="month" id="monthName">January 2027</div><div class="calendar" id="calendarGrid"></div></div>
+ <div class="cal-controls"><button id="prevMonth">‹ Previous</button><button id="nextMonth">Next ›</button></div></div>
+ <p class="copy">Friday, 1 January 2027 · 23 Rajab 1448 Hijri<br>7 PM onwards</p>
+ <div class="count"><div class="time"><b id="d">--</b><small>DAYS</small></div><div class="time"><b id="h">--</b><small>HOURS</small></div><div class="time"><b id="m">--</b><small>MINUTES</small></div><div class="time"><b id="s">--</b><small>SECONDS</small></div></div></div></section>
+<section class="section red" id="venue"><div class="inner"><div class="eyebrow">We would be honoured</div><h2>Where</h2>
+ <div class="details"><div class="detail"><h3>Nikah &amp; Reception</h3><p>Kesar Baug<br>Charnull, Dongri<br>Mumbai-9</p></div><div class="detail"><h3>Residence</h3><p>Noble House, 190-194<br>Kambekar Street, 4th Floor<br>Room No. 407, Mumbai-3</p></div></div>
+ <p class="copy">7 PM onwards<br>For enquiries: 92209 89224</p>
+ <a class="mapbtn" href="https://share.google/Vr8nWu4uFpfaaw1WB" target="_blank" rel="noopener">⌖ OPEN VENUE LOCATION IN GOOGLE MAPS</a>
+ </div></section>
+<section class="section ivory" id="blessings"><div class="inner"><div class="eyebrow">Two families, one journey</div><h2>With blessings</h2><p class="copy">With the blessings of Allah and the prayers of our elders, we begin this beautiful new chapter.</p><div class="script">Arshi &amp; Mohammed Hasan</div></div></section>
+<section class="section satin"><div class="inner"><div class="eyebrow">The original invitation</div><h2>Our invitation card</h2><div class="card"><img src="invitation-card.jpg" alt="Arshi and Mohammed Hasan original wedding invitation"></div></div></section>
+<section class="section ivory" id="wishes"><div class="inner"><div class="eyebrow">Your duas mean the world to us</div><h2>Wishes</h2><p class="copy">Leave your blessings for the couple</p><form class="form" id="wishForm"><label>Your name</label><input id="wn" required placeholder="Your name"><label>Your wishes</label><textarea id="wt" required placeholder="Write your blessings"></textarea><button>Send your wishes</button></form><div id="wishList"></div></div></section>
+<section class="section red" id="rsvp"><div class="inner"><div class="eyebrow">Kindly reply</div><h2>Will you join us?</h2><p class="copy">Your presence and duas would mean so much to us.</p><form class="form" id="rsvpForm"><label>Your name</label><input id="rn" required placeholder="Your name"><label>Will you attend?</label><select id="yes"><option>Joyfully yes</option><option>Sadly no</option></select><label>Number of guests</label><input id="qty" type="number" min="1" max="20" value="1"><button>Send my RSVP</button></form></div></section>
+</main><footer>بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا<br>May Allah bless you both and shower His blessings upon you.<br><br>Arshi &amp; Mohammed Hasan · 1 January 2027</footer>
+<script>
+const sp=document.getElementById('sparks');for(let i=0;i<85;i++){let e=document.createElement('i');e.className='spark';e.style.left=Math.random()*100+'%';e.style.top=Math.random()*100+'%';e.style.animationDelay=Math.random()*4+'s';sp.appendChild(e)}
+let autoTimer=null,autoRunning=false;
+function startAutoScroll(){if(autoRunning)return;autoRunning=true;document.getElementById('scrollControls').style.display='flex';function step(){if(!autoRunning)return;window.scrollBy(0,1);if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2){stopAutoScroll();return}autoTimer=setTimeout(step,24)}step()}
+function stopAutoScroll(){autoRunning=false;clearTimeout(autoTimer)}
+document.getElementById('pauseScroll').onclick=stopAutoScroll;document.getElementById('resumeScroll').onclick=startAutoScroll;
+const audio=document.getElementById('bgMusic');
+async function playMusic(){audio.volume=.7;audio.loop=true;await audio.play();document.getElementById('music').textContent='♫ MUSIC ON'}
+document.getElementById('open').addEventListener('click',()=>{if(document.body.classList.contains('open'))return;document.body.classList.add('open');document.getElementById('open').style.display='none';playMusic().catch(()=>{document.getElementById('music').textContent='♫ TAP TO PLAY'});setTimeout(()=>{document.getElementById('invitation').scrollIntoView({behavior:'smooth'});setTimeout(startAutoScroll,1800)},2300)});
+document.getElementById('music').onclick=async()=>{if(audio.paused){try{await playMusic()}catch(e){document.getElementById('music').textContent='♫ AUDIO UNAVAILABLE'}}else{audio.pause();document.getElementById('music').textContent='♫ MUSIC OFF'}};
+audio.addEventListener('ended',()=>{if(!audio.loop)document.getElementById('music').textContent='♫ PLAY MUSIC'});
+audio.addEventListener('error',()=>{document.getElementById('music').textContent='♫ AUDIO ERROR'});
+const months=['January','February','March','April','May','June','July','August','September','October','November','December'];let viewYear=2027,viewMonth=0;
+function drawCalendar(){const page=document.getElementById('calendarPage'),grid=document.getElementById('calendarGrid');page.classList.add('turn');setTimeout(()=>{document.getElementById('monthName').textContent=months[viewMonth]+' '+viewYear;grid.innerHTML='';['S','M','T','W','T','F','S'].forEach(x=>{let s=document.createElement('span');s.textContent=x;grid.appendChild(s)});let first=new Date(viewYear,viewMonth,1).getDay(),total=new Date(viewYear,viewMonth+1,0).getDate();for(let i=0;i<first;i++){let s=document.createElement('span');grid.appendChild(s)}for(let day=1;day<=total;day++){let s=document.createElement('span');s.textContent=day;if(viewYear===2027&&viewMonth===0&&day===1)s.className='chosen';grid.appendChild(s)}page.classList.remove('turn')},300)}
+document.getElementById('prevMonth').onclick=()=>{viewMonth--;if(viewMonth<0){viewMonth=11;viewYear--}drawCalendar()};document.getElementById('nextMonth').onclick=()=>{viewMonth++;if(viewMonth>11){viewMonth=0;viewYear++}drawCalendar()};drawCalendar();
+const target=new Date('2027-01-01T19:00:00+05:30').getTime();function tick(){let t=Math.max(0,target-Date.now()),v=[Math.floor(t/86400000),Math.floor(t/3600000)%24,Math.floor(t/60000)%60,Math.floor(t/1000)%60];['d','h','m','s'].forEach((id,i)=>document.getElementById(id).textContent=String(v[i]).padStart(2,'0'))}tick();setInterval(tick,1000);
+document.getElementById('wishForm').onsubmit=e=>{e.preventDefault();let box=document.createElement('div');box.className='wish';let b=document.createElement('b');b.textContent=document.getElementById('wn').value;let p=document.createElement('div');p.textContent=document.getElementById('wt').value;box.append(b,p);document.getElementById('wishList').prepend(box);e.target.reset()};
+document.getElementById('rsvpForm').onsubmit=e=>{e.preventDefault();let msg=`Wedding RSVP - Arshi & Mohammed Hasan\nName: ${document.getElementById('rn').value}\nAttendance: ${document.getElementById('yes').value}\nGuests: ${document.getElementById('qty').value}`;location.href='https://wa.me/919220989224?text='+encodeURIComponent(msg)};
+</script></body></html>
